@@ -1,0 +1,58 @@
+_meta:
+  type: "rolesmapping"
+  config_version: 2
+
+customer_role:
+  reserved: false
+  backend_roles:
+  - "os-configteam"
+  description: "Maps backend roles to customer role"
+
+all_access:
+  reserved: false
+  backend_roles:
+  - "admin"
+  - "os-ping"
+  description: "Maps admin to all_access"
+
+logstash:
+  reserved: false
+  backend_roles:
+  - "logstash"
+
+logstash_write:
+  reserved: false
+  backend_roles:
+  - "logstash"
+
+kibana_user:
+  reserved: false
+  backend_roles:
+  - "kibanauser"
+  - "os-configteam"
+  description: "Maps kibanauser and customer to kibana_user"
+
+kibana_server:
+  reserved: true
+  users:
+  - "kibanaserver"
+
+bootstrap:
+  reserved: true
+  users:
+  - "bootstrap"
+
+read_prometheus:
+  backend_roles:
+  - "opendistro_security_anonymous_backendrole"
+
+alerting_full_access:
+  reserved: true
+  backend_roles:
+  - "os-configteam"
+
+reports_full_access:
+  reserved: true
+  backend_roles:
+  - "os-ping"
+  - "os-configteam"
