@@ -23,6 +23,7 @@ See the Confluence [Component Patch Homepage](https://pingidentity.atlassian.net
 | `components/logging/osd_pf_unique_users_patch_1_19_2` | Adds PF unique-users dashboard; extends PF audit retention to 45 days | 1.19.2 |
 | `components/network/nlb_heartbeat_patch_2_0` | Fixes missing NLB annotation and PingCentral heartbeat content-length (PDO-9671, PDO-9687) | 2.0 |
 | `components/nginx/ingress_nginx_vuln_2_1_1` | Updates ingress controller to SigSci-enabled image; removes obsolete modsecurity annotations | 2.1.1 |
+| `components/nginx/ingress_nginx_vuln_2_1_2` | Updates ingress nginx image to patch vulnerabilities; removes obsolete modsecurity annotations; re-enables controller metrics | 2.1.1 |
 | `components/nginx_configmap_patch_1_18` | Configures ingress-nginx-public: SigSci module, worker tuning, upstream log format, SSL ciphers | 1.18 |
 | `components/nginx_configmap_patch_1_19` | Configures ingress-nginx-public: SigSci module, worker tuning, upstream log format, SSL ciphers | 1.19 |
 | `components/remove_modsecurity_ingress_patch_2_2` | Removes modsecurity annotations from all ingress resources after ingress-nginx 1.14.4 upgrade | 2.2+ |
