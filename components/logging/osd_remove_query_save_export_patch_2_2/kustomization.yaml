@@ -8,6 +8,7 @@ secretGenerator:
     type: Opaque
     files:
       - roles_mapping.yml
+      - roles.yml
 
 generatorOptions:
   disableNameSuffixHash: true
