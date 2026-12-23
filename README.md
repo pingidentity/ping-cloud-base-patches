@@ -21,6 +21,7 @@ See the Confluence [Component Patch Homepage](https://pingidentity.atlassian.net
 | `components/logging/kube-rbac-proxy_*` | Enables kube-rbac-proxy on controller-manager | 1.19.2, 2.0 |
 | `components/logging/osd_query_csv_patch_*` | Grants OSD users the ability to export queries as CSV | 1.19.2, 2.0 |
 | `components/logging/osd_pf_unique_users_patch_1_19_2` | Adds PF unique-users dashboard; extends PF audit retention to 45 days | 1.19.2 |
+| `components/monitoring/prometheus_agent_metric_drops_*` | Restores high-cardinality metric drop rules in the Prometheus agent scrape config (PDO-12694) | 2.1, 2.2 |
 | `components/network/nlb_heartbeat_patch_2_0` | Fixes missing NLB annotation and PingCentral heartbeat content-length (PDO-9671, PDO-9687) | 2.0 |
 | `components/nginx/ingress_nginx_vuln_2_1_1` | Updates ingress controller to SigSci-enabled image; removes obsolete modsecurity annotations | 2.1.1 |
 | `components/nginx/ingress_nginx_vuln_2_1_2` | Updates ingress nginx image to patch vulnerabilities; removes obsolete modsecurity annotations; re-enables controller metrics | 2.1.1 |
