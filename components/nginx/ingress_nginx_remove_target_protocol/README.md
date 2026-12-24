@@ -1,4 +1,4 @@
-# ingress-nginx Remove backend-protocol Annotation — P1AS v2.2
+# ingress-nginx Remove backend-protocol Annotation — P1AS v2.2.3
 
 Removes the `nginx.ingress.kubernetes.io/backend-protocol: TCP` annotation from the PingDirectory admin Ingresses. ingress-nginx does not accept `TCP` for this annotation, so it logs the warning below on every sync and falls back to HTTP. Removing the annotation silences the warning and does not change the traffic behavior.
 
